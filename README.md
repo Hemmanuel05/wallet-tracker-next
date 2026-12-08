@@ -4,4 +4,4 @@ Track and manage your crypto wallets with Next.js and React.
 
 ## Updates
 
-Commit 5
+Commit 6
