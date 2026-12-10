@@ -1,6 +1,5 @@
-import { Wallet } from '@walletconnect/client';
+import { RealTimeBalanceTracker } from './modules/real-time-balance-tracker';
 
-export const walletConnectConfig: Wallet = {
-  projectId: 'your-project-id',
-  chains: ['ethereum'],
-};
+export const wallets = [
+  { id: 1, name: 'Ethereum', tracker: RealTimeBalanceTracker, config: { apiKey: 'your-api-key' } }
+];
